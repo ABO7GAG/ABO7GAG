@@ -2,6 +2,8 @@
   <img src="https://skillicons.dev/icons?i=rust,c,zig,linux,arch,neovim,vim,emacs,bash,python,html,css,git,github&theme=dark" />
 </p>
 
+<p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABO7GAG&layout=donut&theme=dark&hide_border=true" /> </p>
+
 # عربي
 
 ## أهلا وسهلا بيكوا في الصفحة الرسمية لأبو حجاج، الصفحة اللي بتعرفكوا مين أبو حجاج؟
@@ -60,12 +62,7 @@
 
 ### كان معاكم الفتى الجامد أبو حجاج من القاهرة 2026
 
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=ABO7GAG&theme=vue-dark&locale=ar" width="35%" />
-  </a>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABO7GAG&layout=donut&theme=dark&hide_border=true" width="35%" />
-</p>
+[![GitHub Streak](https://streak-stats.demolab.com?user=ABO7GAG&theme=vue-dark&locale=ar)](https://git.io/streak-stats)
 
 ---
 
