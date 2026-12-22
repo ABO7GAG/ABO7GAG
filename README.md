@@ -4,7 +4,7 @@
 
 <p align="center"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABO7GAG&layout=donut&theme=dark&hide_border=true" /> </p>
 
-# عربي
+# عربي | there is english after the arabic
 
 ## أهلا وسهلا بيكوا في الصفحة الرسمية لأبو حجاج، الصفحة اللي بتعرفكوا مين أبو حجاج؟
 
