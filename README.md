@@ -123,3 +123,5 @@ And if you're going to participate in a discussion, please make sure you have th
 This applies to projects that are not designed for beginners. You'll generally find me mentioning that in the project description.
 
 ### This was the cool guy, Abo Hgag, from Cairo, 2026.
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=ABO7GAG&theme=vue-dark)](https://git.io/streak-stats)
