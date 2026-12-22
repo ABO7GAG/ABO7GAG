@@ -62,6 +62,10 @@
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=ABO7GAG&theme=vue-dark&locale=ar)](https://git.io/streak-stats)
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABO7GAG&layout=compact&theme=dark&hide_border=true" />
+</p>
+
 ---
 
 # English
