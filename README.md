@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,c,linux,arch,neovim,python,html,css,js,git,github&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=rust,c,zig,linux,arch,neovim,vim,emacs,bash,python,html,scss,ts,git,github&theme=dark" />
 </p>
 
 # عربي
