@@ -60,6 +60,8 @@
 
 ### كان معاكم الفتى الجامد أبو حجاج من القاهرة 2026
 
+[![GitHub Streak](https://streak-stats.demolab.com?user=ABO7GAG&theme=vue-dark&locale=ar)](https://git.io/streak-stats)
+
 ---
 
 # English
