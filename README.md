@@ -60,7 +60,12 @@
 
 ### كان معاكم الفتى الجامد أبو حجاج من القاهرة 2026
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=ABO7GAG&theme=vue-dark&locale=ar)](https://git.io/streak-stats) <p align="right"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABO7GAG&layout=donut&theme=dark&hide_border=true" /> </p>
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img src="https://streak-stats.demolab.com?user=ABO7GAG&theme=vue-dark&locale=ar" width="49%" />
+  </a>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ABO7GAG&layout=donut&theme=dark&hide_border=true" width="49%" />
+</p>
 
 ---
 
